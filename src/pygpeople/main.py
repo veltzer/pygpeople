@@ -1,6 +1,7 @@
 """
 main
 """
+
 import json
 from typing import Any
 
@@ -32,10 +33,7 @@ def get_api() -> Any:
 )
 def me() -> None:
     api = get_api()
-    results = api.people().get(
-        resourceName="people/me",
-        personFields="names,emailAddresses"
-    ).execute()
+    results = api.people().get(resourceName="people/me", personFields="names,emailAddresses").execute()
     print(json.dumps(results, indent=2))
 
 

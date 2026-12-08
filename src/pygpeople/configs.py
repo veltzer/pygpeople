@@ -10,4 +10,7 @@ class ConfigEmpty(Config):
     Dummy config
     """
 
-    doit = ParamCreator.create_bool(help_string="Really fix the source?", default=True,)
+    doit = ParamCreator.create_bool(
+        help_string="Really fix the source?",
+        default=True,
+    )
